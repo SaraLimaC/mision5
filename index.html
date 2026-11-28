@@ -15,14 +15,14 @@
   <body class="font-texto bg-fondo text-letra " >
     <header>
       <nav aria-label="Principal" class="flex items-center justify-between px-4 py-4 md:px-6" >
-        <a class="font-titulo  text-amarillo">Music4You</a>
+        <p class="font-titulo  text-amarillo">Music4You</p>
         <ul  class="hidden gap-8 md:flex">
-          <li><a href="#inicio"> Inicio </a></li>
-          <li><a href="#categorias" > Categorías </a></li>
-          <li><a href="#destacados" > Destacados </a></li>
-          <li><a href="#planes" > Planes </a></li>
+          <li><a href="#inicio" class="hover:text-amarillo"> Inicio </a></li>
+          <li><a href="#categorias" class="hover:text-amarillo"> Categorías </a></li>
+          <li><a href="#destacados" class="hover:text-amarillo"> Destacados </a></li>
+          <li><a href="#planes" class="hover:text-amarillo"> Planes </a></li>
         </ul>
-        <a href="#planes" class="rounded-lg bg-acento px-4 py-2 font-semibold text-fondo hover:bg-naranja">Empieza ya</a>
+        <a href="#planes" class="rounded-lg bg-acento px-5 py-3 text-center font-semibold text-fondo hover:bg-naranja focus-visible:ring-2 focus-visible:ring-amarillo">Empieza ya</a>
       </nav>
       
     </header>
@@ -30,15 +30,15 @@
       <section id="inicio" class="bg-rosa py-seccion">
         <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 lg:grid-cols-2">
           <div class="flex flex-col gap-4">
-            <h1 class="font-titulo ">Música de videojuegos para todo lo que juegas</h1>
-            <p>Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
+            <h1 class="font-titulo text-3xl text-amarillo md:text-5xl">Música de videojuegos para todo lo que juegas</h1>
+            <p class="text-lg">Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
             <div class="flex flex-wrap gap-4">
-              <a href="#planes"  class="rounded-lg bg-acento px-4 py-3 font-semibold text-fondo hover:bg-naranja">Probar gratis</a>
+              <a href="#planes"  class="rounded-lg bg-acento px-5 py-3 text-center font-semibold text-fondo hover:bg-naranja focus-visible:ring-2 focus-visible:ring-amarillo">Probar gratis</a>
               <a href="#destacados" class="rounded-lg border border-letra px-5 py-3 font-semibold">Ver destacados</a>
             </div>
         </div>
       
-        <img src="./src/assets/imagPrincipal.jpg" class="aspect-video w-full rounded-xl object-cover" alt="Auriculares gaming con luces neón y ondas de sonido" />
+        <img src="./src/assets/imagPrincipal.jpg" class="aspect-video w-full rounded-xl object-cover shadow-lg" alt="Auriculares gaming con luces neón y ondas de sonido" />
       </div>
     </section>
 
@@ -69,8 +69,8 @@
       
       <section id="destacados" class="bg-azul py-seccion">
         <div class="mx-auto max-w-6xl px-4">
-          <h2 class="font-titulo ">Bandas sonoras destacadas</h2>
-          <ul class="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <h2 class="font-titulo text-2xl text-amarillo md:text-4xl">Bandas sonoras destacadas</h2>
+          <ul class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
             <li>
               <article class="flex h-full flex-col gap-3 rounded-xl bg-fondo p-4">
                 <img src="./src/assets/theWitcher.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de The Witcher 3" />

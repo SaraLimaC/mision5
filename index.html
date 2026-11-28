@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     
@@ -12,92 +12,96 @@
     <title>music4u</title>
     <script type="module" src="src/main.js"></script>
   </head>
-  <body class="font-texto bg-fondo text-letra">
+  <body class="font-texto bg-fondo text-letra " >
     <header>
-      <nav aria-label="Principal" class="flex items-center justify-between p-6" >
+      <nav aria-label="Principal" class="flex items-center justify-between p-4" >
         <a class="font-titulo ">Music4You</a>
         <ul class="flex gap-8">
-            <li><a href="#inicio"> Inicio </a></li>
-            <li><a href="#categorias" > Categorías </a></li>
-            <li><a href="#destacados" > Destacados </a></li>
-            <li><a href="#planes" > Planes </a></li>
-          </ul>
+          <li><a href="#inicio"> Inicio </a></li>
+          <li><a href="#categorias" > Categorías </a></li>
+          <li><a href="#destacados" > Destacados </a></li>
+          <li><a href="#planes" > Planes </a></li>
+        </ul>
+        <a href="#planes" class="rounded-lg bg-secPlan p-4">Empieza ya</a>
       </nav>
-      <a href="#planes">Empieza ya</a>
+      
     </header>
-    <main >
-      <section id="inicio" class="bg-centro">
+    <main class="p-6">
+      <section id="inicio" class="bg-seccion1 p-4 ">
         <h1 class="font-titulo ">Música de videojuegos para todo lo que juegas</h1>
         <p>Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
         <div>
           <a href="#planes">Probar gratis</a>
           <a href="#destacados">Ver destacados</a>
         </div>
-        <img src="" alt="Descripción de la imagen principal" />
+        <img src="./src/assets/imagPrincipal.jpg" alt="Auriculares gaming con luces neón y ondas de sonido" />
       </section>
+      <section class="p-4"></section>
 
-      <section id="categorias" class="bg-centro">
+      <section id="categorias" class="bg-centro p-4">
         <h2 class="font-titulo ">Busca entre las categorías</h2>
         <p>Elige el género o el tipo de juego.</p>
-        <ul>
+        <ul class="grid grid-cols-2 p-6 gap-4">
           <li>
             <h3 class="font-titulo ">Aventura</h3>
-            <p>Descripción corta.</p>
+            <p>Melodías épicas y orquestales para explorar mundos inmensos.</p>
           </li>
           <li>
             <h3 class="font-titulo ">Acción</h3>
-            <p>Descripción corta.</p>
+            <p>Ritmos frenéticos y guitarras intensas para tus combates más duros.</p>
           </li>
           <li>
             <h3 class="font-titulo ">Retro</h3>
-            <p>Descripción corta.</p>
+            <p>Clásicos en 8 y 16 bits llenos de nostalgia arcade.</p>
           </li>
           <li>
             <h3 class="font-titulo ">Indie</h3>
-            <p>Descripción corta.</p>
+            <p>Joyas experimentales, sintetizadores y sonidos con alma propia.</p>
           </li>
         </ul>
       </section>
-
-      <section id="destacados" class="bg-centro">
+      <section class="p-4"></section>
+      <section id="destacados" class="bg-sec3 p-4">
         <h2 class="font-titulo ">Bandas sonoras destacadas</h2>
         <ul>
           <li>
             <article>
-              <img src="" alt="Portada del álbum" />
-              <h3 class="font-titulo ">Título del álbum</h3>
-              <p>Nombre del juego</p>
+              <img src="./src/assets/theWitcher.jpg" alt="Portada de The Witcher 3" />
+              <h3 class="font-titulo ">The Witcher 3: Wild Hunt (Original Game Soundtrack)</h3>
+              <p>The Witcher 3 · Marcin Przybyłowicz</p>
               <a href="#">Escuchar</a>
             </article>
           </li>
           <li>
             <article>
-              <img src="" alt="Portada del álbum" />
-              <h3 class="font-titulo ">Título del álbum</h3>
-              <p>Nombre del juego</p>
+              <img src="./src/assets/Cyberpunk.png" alt="Portada de Cyberpunk 2077" />
+              <h3 class="font-titulo ">Cyberpunk 2077: Original Score</h3>
+              <p>Cyberpunk 2077 · P.T. Adamczyk</p>
               <a href="#">Escuchar</a>
             </article>
           </li>
           <li>
             <article>
-              <img src="" alt="Portada del álbum" />
-              <h3 class="font-titulo ">Título del álbum</h3>
-              <p>Nombre del juego</p>
+              <img src="./src/assets/HollowKjpg.jpg" alt="Portada de Hollow Knight" />
+              <h3 class="font-titulo ">Hollow Knight (Original Soundtrack)</h3>
+              <p>Hollow Knight · Christopher Larkin</p>
               <a href="#">Escuchar</a>
             </article>
           </li>
         </ul>
       </section>
 
-      <section id="planes" class="bg-seccion1">
+      <section class="p-4"></section>
+
+      <section id="planes" class="bg-secPlan p-4">
         <h2 class="font-titulo ">Elige tu plan</h2>
-        <div>
+        <div class="grid grid-cols-2 p-6 gap-4">
           <article>
             <h3 class="font-titulo ">Gratis</h3>
             <p>0 € al mes</p>
             <ul>
-              <li>Característica 1</li>
-              <li>Característica 2</li>
+              <li>Acceso a más de 500 bandas sonoras</li>
+              <li>Audio en calidad estándar (128 kbps)</li>
             </ul>
             <a href="#">Empezar</a>
           </article>
@@ -105,26 +109,28 @@
             <h3 class="font-titulo ">Premium</h3>
             <p>X € al mes</p>
             <ul>
-              <li>Característica 1</li>
-              <li>Característica 2</li>
-              <li>Característica 3</li>
+              <li>Catálogo completo sin límites ni anuncios</li>
+              <li>Audio sin pérdida</li>
+              <li>Modo offline para escuchar sin conexión</li>
             </ul>
             <a href="#">Suscribirme</a>
           </article>
         </div>
       </section>
 
-      <section class="bg-sec2">
+      <section class="p-4"></section>
+
+      <section class="bg-sec2 p-4">
         <h2 class="font-titulo ">Tu próxima partida suena mejor</h2>
         <p>Únete a Music4You.</p>
         <a href="#planes">Crear cuenta</a>
       </section>
     </main>
 
-    <footer>
+    <footer class="flex items-center justify-between p-4">
       <p>Music4You · 2026</p>
-      <nav aria-label="Redes sociales">
-        <ul>
+      <nav aria-label="Redes sociales" >
+        <ul class="flex gap-3">
           <li><a href="#">Instagram</a></li>
           <li><a href="#">YouTube</a></li>
           <li><a href="#">X</a></li>

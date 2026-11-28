@@ -3,10 +3,12 @@
 @theme {
   /* Colores */
   --color-fondo: #1E0126;
-  --color-seccion1: #590202;
+  --color-seccion1: #591943;
   --color-sec2: #380140;
-  --color-centro: #590202;
+  --color-centro: #383240;
   --color-letra: #FFE401;
+  --color-sec3:#221E41;
+  --color-secPlan: #42142F;
 
   /* Fuentes */
   --font-titulo: "Orbitron", sans-serif;

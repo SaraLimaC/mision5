@@ -1,1 +1,22 @@
 @import "tailwindcss";
+
+@theme {
+  /* Colores */
+  --color-fondo: ##1E0126;
+  --color-seccion1: #590202;
+  --color-sec2: #380140;
+  --color-centro: #BF0A3A;
+
+  /* Fuentes */
+  --font-titulo: "Orbitron", sans-serif;
+  --font-texto: "Rajdhani", sans-serif;
+
+   /* Breakpoint → prefijo 3xl: (1920 px) */
+  --breakpoint-3xl: 120rem;
+
+  /* Base de TODA la escala de espaciado */
+  --spacing: 0.3rem;
+
+  /* Token con nombre → p-gutter, gap-gutter… */
+  --spacing-gutter: 2.5rem;
+}

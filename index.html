@@ -2,12 +2,135 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title></title>
+    <title>music4u</title>
+    <script type="module" src="src/main.js"></script>
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+  <body class="font-texto bg-fondo">
+    <header>
+      <a href="#inicio" class="font-titulo ">Music4You</a>
+        <ul class="flex items-center justify-between p-4 bg-white shadow" >
+      <nav aria-label="Principal"  >
+          <li><a href="#categorias" class="hover:text-blue-600">Categorías</a></li>
+          <li><a href="#destacados" class="hover:text-blue-600">Destacados</a></li>
+          <li><a href="#planes" class="hover:text-blue-600">Planes</a></li>
+        </ul>
+        <a href="#planes">Empieza ya</a>
+      </nav>
+    </header>
+
+    <main >
+      <section id="inicio" >
+        <h1 class="font-titulo ">Música de videojuegos para todo lo que juegas</h1>
+        <p>Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
+        <div>
+          <a href="#planes">Probar gratis</a>
+          <a href="#destacados">Ver destacados</a>
+        </div>
+        <img src="" alt="Descripción de la imagen principal" />
+      </section>
+
+      <section id="categorias">
+        <h2 class="font-titulo ">Busca entre las categorías</h2>
+        <p>Elige el género o el tipo de juego.</p>
+        <ul>
+          <li>
+            <h3 class="font-titulo ">Aventura</h3>
+            <p>Descripción corta.</p>
+          </li>
+          <li>
+            <h3 class="font-titulo ">Acción</h3>
+            <p>Descripción corta.</p>
+          </li>
+          <li>
+            <h3 class="font-titulo ">Retro</h3>
+            <p>Descripción corta.</p>
+          </li>
+          <li>
+            <h3 class="font-titulo ">Indie</h3>
+            <p>Descripción corta.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="destacados">
+        <h2 class="font-titulo ">Bandas sonoras destacadas</h2>
+        <ul>
+          <li>
+            <article>
+              <img src="" alt="Portada del álbum" />
+              <h3 class="font-titulo ">Título del álbum</h3>
+              <p>Nombre del juego</p>
+              <a href="#">Escuchar</a>
+            </article>
+          </li>
+          <li>
+            <article>
+              <img src="" alt="Portada del álbum" />
+              <h3 class="font-titulo ">Título del álbum</h3>
+              <p>Nombre del juego</p>
+              <a href="#">Escuchar</a>
+            </article>
+          </li>
+          <li>
+            <article>
+              <img src="" alt="Portada del álbum" />
+              <h3 class="font-titulo ">Título del álbum</h3>
+              <p>Nombre del juego</p>
+              <a href="#">Escuchar</a>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="planes">
+        <h2 class="font-titulo ">Elige tu plan</h2>
+        <div>
+          <article>
+            <h3 class="font-titulo ">Gratis</h3>
+            <p>0 € al mes</p>
+            <ul>
+              <li>Característica 1</li>
+              <li>Característica 2</li>
+            </ul>
+            <a href="#">Empezar</a>
+          </article>
+          <article>
+            <h3 class="font-titulo ">Premium</h3>
+            <p>X € al mes</p>
+            <ul>
+              <li>Característica 1</li>
+              <li>Característica 2</li>
+              <li>Característica 3</li>
+            </ul>
+            <a href="#">Suscribirme</a>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="font-titulo ">Tu próxima partida suena mejor</h2>
+        <p>Únete a Music4You.</p>
+        <a href="#planes">Crear cuenta</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>Music4You · 2026</p>
+      <nav aria-label="Redes sociales">
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">X</a></li>
+        </ul>
+      </nav>
+    </footer>
+
   </body>
 </html>

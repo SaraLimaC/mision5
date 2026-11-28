@@ -2,10 +2,11 @@
 
 @theme {
   /* Colores */
-  --color-fondo: ##1E0126;
+  --color-fondo: #1E0126;
   --color-seccion1: #590202;
   --color-sec2: #380140;
-  --color-centro: #BF0A3A;
+  --color-centro: #FF7B25;
+  --color-letra: #FFE401;
 
   /* Fuentes */
   --font-titulo: "Orbitron", sans-serif;
@@ -20,3 +21,5 @@
   /* Token con nombre → p-gutter, gap-gutter… */
   --spacing-gutter: 2.5rem;
 }
+
+.p { color: var (--color-texto)}

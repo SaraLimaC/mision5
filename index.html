@@ -12,21 +12,21 @@
     <title>music4u</title>
     <script type="module" src="src/main.js"></script>
   </head>
-  <body class="font-texto bg-fondo">
-    <header>
+  <body class="font-texto bg-fondo text-letra">
+    <header class="flex items-center justify-between p-6">
       <a href="#inicio" class="font-titulo ">Music4You</a>
-        <ul class="flex items-center justify-between p-4 bg-white shadow" >
-      <nav aria-label="Principal"  >
-          <li><a href="#categorias" class="hover:text-blue-600">Categorías</a></li>
-          <li><a href="#destacados" class="hover:text-blue-600">Destacados</a></li>
-          <li><a href="#planes" class="hover:text-blue-600">Planes</a></li>
+      <nav aria-label="Principal"  class="bg-seccion1 ">
+        <ul class="">
+          <li><a href="#categorias" >Categorías</a></li>
+          <li><a href="#destacados" >Destacados</a></li>
+          <li><a href="#planes" >Planes</a></li>
         </ul>
         <a href="#planes">Empieza ya</a>
       </nav>
     </header>
 
     <main >
-      <section id="inicio" >
+      <section id="inicio" class="bg-centro">
         <h1 class="font-titulo ">Música de videojuegos para todo lo que juegas</h1>
         <p>Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
         <div>
@@ -36,7 +36,7 @@
         <img src="" alt="Descripción de la imagen principal" />
       </section>
 
-      <section id="categorias">
+      <section id="categorias" class="bg-centro">
         <h2 class="font-titulo ">Busca entre las categorías</h2>
         <p>Elige el género o el tipo de juego.</p>
         <ul>
@@ -59,7 +59,7 @@
         </ul>
       </section>
 
-      <section id="destacados">
+      <section id="destacados" class="bg-centro">
         <h2 class="font-titulo ">Bandas sonoras destacadas</h2>
         <ul>
           <li>
@@ -89,7 +89,7 @@
         </ul>
       </section>
 
-      <section id="planes">
+      <section id="planes" class="bg-seccion1">
         <h2 class="font-titulo ">Elige tu plan</h2>
         <div>
           <article>
@@ -114,7 +114,7 @@
         </div>
       </section>
 
-      <section>
+      <section class="bg-sec2">
         <h2 class="font-titulo ">Tu próxima partida suena mejor</h2>
         <p>Únete a Music4You.</p>
         <a href="#planes">Crear cuenta</a>

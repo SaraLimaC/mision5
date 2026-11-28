@@ -14,86 +14,92 @@
   </head>
   <body class="font-texto bg-fondo text-letra " >
     <header>
-      <nav aria-label="Principal" class="flex items-center justify-between p-4" >
-        <a class="font-titulo ">Music4You</a>
-        <ul class="flex gap-8">
+      <nav aria-label="Principal" class="flex items-center justify-between px-4 py-4 md:px-6" >
+        <a class="font-titulo  text-amarillo">Music4You</a>
+        <ul  class="hidden gap-8 md:flex">
           <li><a href="#inicio"> Inicio </a></li>
           <li><a href="#categorias" > Categorías </a></li>
           <li><a href="#destacados" > Destacados </a></li>
           <li><a href="#planes" > Planes </a></li>
         </ul>
-        <a href="#planes" class="rounded-lg bg-secPlan p-4">Empieza ya</a>
+        <a href="#planes" class="rounded-lg bg-acento px-4 py-2 font-semibold text-amarillo hover:bg-naranja">Empieza ya</a>
       </nav>
       
     </header>
-    <main class="p-6">
-      <section id="inicio" class="bg-seccion1 p-4 ">
-        <h1 class="font-titulo ">Música de videojuegos para todo lo que juegas</h1>
-        <p>Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
-        <div>
-          <a href="#planes">Probar gratis</a>
-          <a href="#destacados">Ver destacados</a>
+    <main>
+      <section id="inicio" class="bg-seccion1 py-seccion">
+        <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 lg:grid-cols-2">
+          <div class="flex flex-col gap-4">
+            <h1 class="font-titulo ">Música de videojuegos para todo lo que juegas</h1>
+            <p>Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
+            <div class="flex flex-wrap gap-4">
+              <a href="#planes"  class="rounded-lg bg-acento px-4 py-2 font-semibold text-amarillo hover:bg-naranja">Probar gratis</a>
+              <a href="#destacados" class="rounded-lg border border-letra px-5 py-3 font-semibold">Ver destacados</a>
+            </div>
         </div>
-        <img src="./src/assets/imagPrincipal.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Auriculares gaming con luces neón y ondas de sonido" />
-      </section>
-      <section class="p-4"></section>
+      
+        <img src="./src/assets/imagPrincipal.jpg" class="aspect-video w-full rounded-xl object-cover" alt="Auriculares gaming con luces neón y ondas de sonido" />
+      </div>
+    </section>
 
-      <section id="categorias" class="bg-centro p-4">
-        <h2 class="font-titulo ">Busca entre las categorías</h2>
-        <p>Elige el género o el tipo de juego.</p>
-        <ul class="grid grid-cols-2 p-6 gap-4">
-          <li>
-            <h3 class="font-titulo ">Aventura</h3>
-            <p>Melodías épicas y orquestales para explorar mundos inmensos.</p>
-          </li>
-          <li>
-            <h3 class="font-titulo ">Acción</h3>
-            <p>Ritmos frenéticos y guitarras intensas para tus combates más duros.</p>
-          </li>
-          <li>
-            <h3 class="font-titulo ">Retro</h3>
-            <p>Clásicos en 8 y 16 bits llenos de nostalgia arcade.</p>
-          </li>
-          <li>
-            <h3 class="font-titulo ">Indie</h3>
-            <p>Joyas experimentales, sintetizadores y sonidos con alma propia.</p>
-          </li>
-        </ul>
+      <section id="categorias" class="bg-centro py-seccion">
+        <div class="mx-auto max-w-6xl px-4">
+          <h2 class="font-titulo text-2xl text-amarillo md:text-4xl">Busca entre las categorías</h2>
+          <p>Elige el género o el tipo de juego.</p>
+          <ul class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="rounded-xl bg-fondo p-6">
+              <h3 class="font-titulo text-xl">Aventura</h3>
+              <p>Melodías épicas y orquestales para explorar mundos inmensos.</p>
+            </li>
+            <li class="rounded-xl bg-fondo p-6">
+              <h3 class="font-titulo text-xl">Acción</h3>
+              <p>Ritmos frenéticos y guitarras intensas para tus combates más duros.</p>
+            </li>
+            <li class="rounded-xl bg-fondo p-6">
+              <h3 class="font-titulo text-xl">Retro</h3>
+              <p>Clásicos en 8 y 16 bits llenos de nostalgia arcade.</p>
+            </li>
+            <li class="rounded-xl bg-fondo p-6">
+              <h3 class="font-titulo text-xl">Indie</h3>
+              <p>Joyas experimentales, sintetizadores y sonidos con alma propia.</p>
+            </li>
+          </ul>
+        </div>
       </section>
-      <section class="p-4"></section>
-      <section id="destacados" class="bg-sec3 p-4">
-        <h2 class="font-titulo ">Bandas sonoras destacadas</h2>
-        <ul class="grid grid-cols-1 gap-6 md:grid-cols-3">
-          <li>
-            <article>
-              <img src="./src/assets/theWitcher.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de The Witcher 3" />
-              <h3 class="font-titulo ">The Witcher 3: Wild Hunt (Original Game Soundtrack)</h3>
-              <p>The Witcher 3 · Marcin Przybyłowicz</p>
-              <a href="#">Escuchar</a>
-            </article>
-          </li>
-          <li>
-            <article>
-              <img src="./src/assets/Cyberpunk.png" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de Cyberpunk 2077" />
-              <h3 class="font-titulo ">Cyberpunk 2077: Original Score</h3>
-              <p>Cyberpunk 2077 · P.T. Adamczyk</p>
-              <a href="#">Escuchar</a>
-            </article>
-          </li>
-          <li>
-            <article>
-              <img src="./src/assets/HollowKjpg.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de Hollow Knight" />
-              <h3 class="font-titulo ">Hollow Knight (Original Soundtrack)</h3>
-              <p>Hollow Knight · Christopher Larkin</p>
-              <a href="#">Escuchar</a>
-            </article>
-          </li>
-        </ul>
+      
+      <section id="destacados" class="bg-sec3 py-seccion">
+        <div class="mx-auto max-w-6xl px-4">
+          <h2 class="font-titulo ">Bandas sonoras destacadas</h2>
+          <ul class="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <li>
+              <article class="flex h-full flex-col gap-3 rounded-xl bg-fondo p-4">
+                <img src="./src/assets/theWitcher.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de The Witcher 3" />
+                <h3 class="font-titulo ">The Witcher 3: Wild Hunt (Original Game Soundtrack)</h3>
+                <p>The Witcher 3 · Marcin Przybyłowicz</p>
+                <a href="#">Escuchar</a>
+              </article>
+            </li>
+            <li>
+              <article class="flex h-full flex-col gap-3 rounded-xl bg-fondo p-4">
+                <img src="./src/assets/Cyberpunk.png" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de Cyberpunk 2077" />
+                <h3 class="font-titulo ">Cyberpunk 2077: Original Score</h3>
+                <p>Cyberpunk 2077 · P.T. Adamczyk</p>
+                <a href="#">Escuchar</a>
+              </article>
+            </li>
+            <li>
+              <article class="flex h-full flex-col gap-3 rounded-xl bg-fondo p-4">
+                <img src="./src/assets/HollowKjpg.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de Hollow Knight" />
+                <h3 class="font-titulo ">Hollow Knight (Original Soundtrack)</h3>
+                <p>Hollow Knight · Christopher Larkin</p>
+                <a href="#">Escuchar</a>
+              </article>
+            </li>
+          </ul>
+        </div>
       </section>
 
-      <section class="p-4"></section>
-
-      <section id="planes" class="bg-secPlan p-4">
+      <section id="planes" class="bg-secPlan py-seccion">
         <h2 class="font-titulo ">Elige tu plan</h2>
         <div class="grid grid-cols-2 p-6 gap-4">
           <article>
@@ -118,16 +124,14 @@
         </div>
       </section>
 
-      <section class="p-4"></section>
-
-      <section class="bg-sec2 p-4">
+      <section class="bg-sec2 py-seccion">
         <h2 class="font-titulo ">Tu próxima partida suena mejor</h2>
         <p>Únete a Music4You.</p>
         <a href="#planes">Crear cuenta</a>
       </section>
     </main>
 
-    <footer class="flex items-center justify-between p-4">
+    <footer class="flex items-center justify-between py-seccion">
       <p>Music4You · 2026</p>
       <nav aria-label="Redes sociales" >
         <ul class="flex gap-3">

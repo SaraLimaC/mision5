@@ -6,22 +6,18 @@
   --color-seccion1: #591943;
   --color-sec2: #380140;
   --color-centro: #383240;
-  --color-letra: #FFE401;
+  --color-letra: #fff1fa;
   --color-sec3:#221E41;
   --color-secPlan: #42142F;
+  --color-amarillo: #FFE401;
+  --color-naranja: #ff7a1a;
+  --color-acento: #ff2e93 ;
 
   /* Fuentes */
   --font-titulo: "Orbitron", sans-serif;
   --font-texto: "Rajdhani", sans-serif;
+  
 
-   /* Breakpoint → prefijo 3xl: (1920 px) */
-  --breakpoint-3xl: 120rem;
-
-  /* Base de TODA la escala de espaciado */
-  --spacing: 0.3rem;
-
-  /* Token con nombre → p-gutter, gap-gutter… */
-  --spacing-gutter: 2.5rem;
+  /* Token con nombre*/
+  --spacing-seccion: 4rem;
 }
-
-.p { color: var (--color-texto)}

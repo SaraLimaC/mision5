@@ -1,22 +1,49 @@
 @import "tailwindcss";
 
 @theme {
-  /* Colores */
-  --color-fondo: #1E0126;
-  --color-rosa: #591943;
-  --color-sec2: #380140;
-  --color-gris: #383240;
-  --color-letra: #fff1fa;
-  --color-azul:#221E41;
-  --color-amarillo: #FFE401;
-  --color-naranja: #ff7a1a;
-  --color-acento: #ff2e93 ;
+  /* Colores tema claro*/
+  --color-base: #fff7fc;
+  --color-secc1: #ffe3f1;
+  --color-secc2: #f3e5ff;
+  --color-sec3: #fff7fc;
+  --color-tarjeta: #ffffff;
+  --color-letra: #2a0a33;
+  --color-otraletra: #8f0a4b;
+  --color-acento: #ff2e93;
+  --color-hover: #ff7a1a;
+  --color-sobre-acento: #1E0126;
+  --color-nav: black;
 
   /* Fuentes */
-  --font-titulo: "Orbitron", sans-serif;
-  --font-texto: "Rajdhani", sans-serif;
-  
+    --font-titulo: "Orbitron", sans-serif;
+    --font-texto: "Rajdhani", sans-serif;
 
   /* Token con nombre*/
   --spacing-seccion: 4rem;
+}
+/*Tema oscuro*/
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-base: #1E0126;
+    --color-tarjeta: #1E0126;
+    --color-secc1: #591943;
+    --color-secc2: #383240;
+    --color-letra: #fff1fa;
+    --color-sobre-acento: #fff1fa;
+    --color-sec3:#221E41;
+    --color-otraletra: #FFE401;
+    --color-nav:white;
+  
+    }
+}
+
+@keyframes entrada {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+     opacity: 1;
+    transform: translateY(0);
+  }
 }

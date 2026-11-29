@@ -9,57 +9,57 @@
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>music4u</title>
+    <title>Music4You</title>
     <script type="module" src="src/main.js"></script>
   </head>
-  <body class="font-texto bg-fondo text-letra " >
+  <body class="font-texto bg-base text-letra " >
     <header>
-      <nav aria-label="Principal" class="flex items-center justify-between px-4 py-4 md:px-6" >
-        <p class="font-titulo  text-amarillo">Music4You</p>
-        <ul  class="hidden gap-8 md:flex">
-          <li><a href="#inicio" class="hover:text-amarillo"> Inicio </a></li>
-          <li><a href="#categorias" class="hover:text-amarillo"> Categorías </a></li>
-          <li><a href="#destacados" class="hover:text-amarillo"> Destacados </a></li>
-          <li><a href="#planes" class="hover:text-amarillo"> Planes </a></li>
+      <nav aria-label="Principal" class="flex flex-wrap items-center justify-between px-4 py-4 md:px-6" >
+        <a href="#inicio" class="font-titulo text-otraletra">Music4You</a>
+        <ul  class="order-last flex w-full justify-center gap-4 text-sm md:order-0 md:w-auto md:gap-8 md:text-base">
+          <li><a href="#inicio" class=" text-nav hover:text-otraletra"> Inicio </a></li>
+          <li><a href="#categorias" class=" text-nav hover:text-otraletra"> Categorías </a></li>
+          <li><a href="#destacados" class=" text-nav hover:text-otraletra"> Destacados </a></li>
+          <li><a href="#planes" class="  text-nav hover:text-otraletra"> Planes </a></li>
         </ul>
-        <a href="#planes" class="rounded-lg bg-acento px-5 py-3 text-center font-semibold text-fondo hover:bg-naranja focus-visible:ring-2 focus-visible:ring-amarillo">Empieza ya</a>
+        <a href="#planes" class="rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento hover:bg-hover focus-visible:ring-2 focus-visible:ring-otraletra">Empieza ya</a>
       </nav>
       
     </header>
     <main>
-      <section id="inicio" class="bg-rosa py-seccion">
-        <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 lg:grid-cols-2">
+      <section id="inicio" class="bg-secc1 py-seccion">
+        <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 md:grid-cols-2">
           <div class="flex flex-col gap-4">
-            <h1 class="font-titulo text-3xl text-amarillo md:text-5xl">Música de videojuegos para todo lo que juegas</h1>
+            <h1 class="font-titulo text-3xl text-otraletra md:text-4xl lg:text-5xl">Música de videojuegos para todo lo que juegas</h1>
             <p class="text-lg">Escucha bandas sonoras y crea listas totalmente personalizadas.</p>
             <div class="flex flex-wrap gap-4">
-              <a href="#planes"  class="rounded-lg bg-acento px-5 py-3 text-center font-semibold text-fondo hover:bg-naranja focus-visible:ring-2 focus-visible:ring-amarillo">Probar gratis</a>
-              <a href="#destacados" class="rounded-lg border border-letra px-5 py-3 font-semibold">Ver destacados</a>
+              <a href="#planes"  class="rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento hover:bg-hover focus-visible:ring-2 focus-visible:ring-otraletra">Probar gratis</a>
+              <a href="#destacados" class="rounded-lg border border-letra px-5 py-3 font-semibold hover:bg-letra/10 focus-visible:ring-2 focus-visible:ring-otraletra text-center">Ver destacados</a>
             </div>
         </div>
       
-        <img src="./src/assets/imagPrincipal.jpg" class="aspect-video w-full rounded-xl object-cover shadow-lg" alt="Auriculares gaming con luces neón y ondas de sonido" />
+        <img src="./src/assets/imagPrincipal.jpg" class="aspect-video w-full rounded-xl object-cover shadow-lg motion-safe:animate-entrada" alt="Auriculares gaming con luces neón y ondas de sonido" />
       </div>
     </section>
 
-      <section id="categorias" class="bg-gris py-seccion">
+      <section id="categorias" class="bg-secc2 py-seccion">
         <div class="mx-auto max-w-6xl px-4">
-          <h2 class="font-titulo text-2xl text-amarillo md:text-4xl">Busca entre las categorías</h2>
+          <h2 class="font-titulo text-2xl text-otraletra md:text-4xl">Busca entre las categorías</h2>
           <p>Elige el género o el tipo de juego.</p>
           <ul class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            <li class="rounded-xl bg-fondo p-6">
+            <li class="rounded-xl bg-tarjeta p-6 shadow-md dark:shadow-none">
               <h3 class="font-titulo text-xl">Aventura</h3>
               <p>Melodías épicas y orquestales para explorar mundos inmensos.</p>
             </li>
-            <li class="rounded-xl bg-fondo p-6">
+            <li class="rounded-xl bg-tarjeta p-6 shadow-md dark:shadow-none">
               <h3 class="font-titulo text-xl">Acción</h3>
               <p>Ritmos frenéticos y guitarras intensas para tus combates más duros.</p>
             </li>
-            <li class="rounded-xl bg-fondo p-6">
+            <li class="rounded-xl bg-tarjeta p-6 shadow-md dark:shadow-none">
               <h3 class="font-titulo text-xl">Retro</h3>
               <p>Clásicos en 8 y 16 bits llenos de nostalgia arcade.</p>
             </li>
-            <li class="rounded-xl bg-fondo p-6">
+            <li class="rounded-xl bg-tarjeta p-6 shadow-md dark:shadow-none">
               <h3 class="font-titulo text-xl">Indie</h3>
               <p>Joyas experimentales, sintetizadores y sonidos con alma propia.</p>
             </li>
@@ -67,81 +67,81 @@
         </div>
       </section>
       
-      <section id="destacados" class="bg-azul py-seccion">
+      <section id="destacados" class="bg-sec3 py-seccion">
         <div class="mx-auto max-w-6xl px-4">
-          <h2 class="font-titulo text-2xl text-amarillo md:text-4xl">Bandas sonoras destacadas</h2>
+          <h2 class="font-titulo text-2xl text-otraletra md:text-4xl">Bandas sonoras destacadas</h2>
           <ul class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
             <li>
-              <article class="flex h-full flex-col gap-3 rounded-xl bg-fondo p-4">
+              <article class="flex h-full flex-col gap-3 rounded-xl bg-tarjeta p-4 shadow-md dark:shadow-none">
                 <img src="./src/assets/theWitcher.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de The Witcher 3" />
-                <h3 class="font-titulo ">The Witcher 3: Wild Hunt (Original Game Soundtrack)</h3>
+                <h3 class="font-titulo line-clamp-2 text-lg ">The Witcher 3: Wild Hunt (Original Game Soundtrack)</h3>
                 <p>The Witcher 3 · Marcin Przybyłowicz</p>
-                <a href="#">Escuchar</a>
+                <a href="https://www.youtube.com/watch?v=yZBZ54JUThE" target="_blank" rel="noopener noreferrer" class="mt-auto rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento hover:bg-hover focus-visible:ring-2 focus-visible:ring-otraletra">Escuchar</a>
               </article>
             </li>
             <li>
-              <article class="flex h-full flex-col gap-3 rounded-xl bg-fondo p-4">
+              <article class="flex h-full flex-col gap-3 rounded-xl bg-tarjeta p-4 shadow-md dark:shadow-none">
                 <img src="./src/assets/Cyberpunk.png" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de Cyberpunk 2077" />
-                <h3 class="font-titulo ">Cyberpunk 2077: Original Score</h3>
+                <h3 class="font-titulo line-clamp-2 text-lg">Cyberpunk 2077: Original Score</h3>
                 <p>Cyberpunk 2077 · P.T. Adamczyk</p>
-                <a href="#">Escuchar</a>
+                <a href="https://www.youtube.com/watch?v=e6jLPlgCCX4" target="_blank" rel="noopener noreferrer" class="mt-auto rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento hover:bg-hover focus-visible:ring-2 focus-visible:ring-otraletra">Escuchar</a>
               </article>
             </li>
             <li>
-              <article class="flex h-full flex-col gap-3 rounded-xl bg-fondo p-4">
+              <article class="flex h-full flex-col gap-3 rounded-xl bg-tarjeta p-4 shadow-md dark:shadow-none">
                 <img src="./src/assets/HollowKjpg.jpg" class="aspect-square w-full rounded-lg object-cover" loading="lazy" alt="Portada de Hollow Knight" />
-                <h3 class="font-titulo ">Hollow Knight (Original Soundtrack)</h3>
+                <h3 class="font-titulo line-clamp-2 text-lg ">Hollow Knight (Original Soundtrack)</h3>
                 <p>Hollow Knight · Christopher Larkin</p>
-                <a href="#">Escuchar</a>
+                <a href="https://www.youtube.com/watch?v=0HbnqjGirFg" target="_blank" rel="noopener noreferrer" class="mt-auto rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento hover:bg-hover focus-visible:ring-2 focus-visible:ring-otraletra">Escuchar</a>
               </article>
             </li>
           </ul>
         </div>
       </section>
 
-      <section id="planes" class="bg-gris py-seccion">
+      <section id="planes" class="bg-secc2 py-seccion">
         <div class="mx-auto max-w-6xl px-4">
-          <h2 class="font-titulo">Elige tu plan</h2>
+          <h2 class="font-titulo text-2xl text-otraletra md:text-4xl">Elige tu plan</h2>
           <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-            <article class="flex flex-col gap-3 rounded-xl bg-fondo p-6">
-              <h3 class="font-titulo ">Gratis</h3>
-              <p>0 € al mes</p>
-              <ul>
+            <article class="flex flex-col gap-3 rounded-xl bg-tarjeta p-6 shadow-md dark:shadow-none">
+              <h3 class="font-titulo text-xl">Gratis</h3>
+              <p class="text-2xl font-bold">0 € al mes</p>
+              <ul class="flex list-disc flex-col gap-2 pl-5">
                 <li>Acceso a más de 500 bandas sonoras</li>
                 <li>Audio en calidad estándar (128 kbps)</li>
               </ul>
-              <a href="#">Empezar</a>
+              <a href="#" class="mt-auto rounded-lg border border-letra px-5 py-3 text-center font-semibold hover:bg-letra/10 focus-visible:ring-2 focus-visible:ring-otraletra">Empezar</a>
             </article>
-            <article class="flex flex-col gap-3 rounded-xl bg-fondo p-6">
-              <h3 class="font-titulo ">Premium</h3>
-              <p>6 € al mes</p>
-              <ul>
+            <article class="flex flex-col gap-3 rounded-xl bg-tarjeta p-6 border-2 border-acento shadow-md dark:shadow-none">
+              <h3 class="font-titulo text-xl">Premium</h3>
+              <p class="text-2xl font-bold">6 € al mes</p>
+              <ul class="flex list-disc flex-col gap-2 pl-5">
                 <li>Catálogo completo sin límites ni anuncios</li>
                 <li>Audio sin pérdida</li>
                 <li>Modo offline para escuchar sin conexión</li>
               </ul>
-              <a href="#">Suscribirme</a>
+              <a href="#" class="mt-auto rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento hover:bg-hover focus-visible:ring-2 focus-visible:ring-otraletra shadow-md dark:shadow-none">Suscribirme</a>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="bg-rosa py-seccion">
-        <div class="mx-auto max-w-6xl px-4">
-          <h2 class="font-titulo ">Tu próxima partida suena mejor</h2>
+      <section class="bg-secc1 py-seccion">
+        <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 text-center">
+          <h2 class="font-titulo text-2xl text-otraletra md:text-4xl ">Tu próxima partida suena mejor</h2>
           <p>Únete a Music4You.</p>
-          <a href="#planes">Crear cuenta</a>
+          <a href="#planes" class="rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento shadow-md dark:shadow-none hover:bg-hover focus-visible:ring-2 focus-visible:ring-otraletra" >Crear cuenta</a>
         </div>
       </section>
     </main>
 
-    <footer class="flex items-center justify-between mx-auto max-w-6xl px-4">
+    <footer class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-6 sm:flex-row">
       <p>Music4You · 2026</p>
       <nav aria-label="Redes sociales" >
         <ul class="flex gap-3">
-          <li><a href="#">Instagram</a></li>
-          <li><a href="#">YouTube</a></li>
-          <li><a href="#">X</a></li>
+          <li><a href="#" class="hover:text-otraletra">Instagram</a></li>
+          <li><a href="#" class="hover:text-otraletra">YouTube</a></li>
+          <li><a href="#" class="hover:text-otraletra">X</a></li>
         </ul>
       </nav>
     </footer>

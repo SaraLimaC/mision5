@@ -13,7 +13,7 @@ Usé Gemini para añadir el enlace de los vídeos de YouTube y hacer que no se a
 
 Después le pedí que hiciera las imágenes insertadas más pequeñas y me dio: img src="..." alt="..." class="w-40 h-40 object-cover rounded-lg". Lo agregué sin cambios y más adelante lo fui modificando a partir de ahí.
 
-Corregí algunos errores de *breakpoints* porque no todas las secciones los tenían y se rompían en móvil.
+Corregí algunos errores de breakpoints porque no todas las secciones los tenían y se rompían en móvil.
 
 Finalmente, para implementar el modo oscuro usé Claude para obtener los colores del modo claro a partir de los que ya tenía. Como los míos ya eran oscuros, los moví de @theme a @media y en @theme los sustituí por los del modo claro que me pasó la IA.
 

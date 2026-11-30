@@ -13,7 +13,7 @@ Usé Gemini para añadir el enlace de los vídeos de YouTube y hacer que no se a
 
 Después le pedí que hiciera las imágenes insertadas más pequeñas y me dio: img src="..." alt="..." class="w-40 h-40 object-cover rounded-lg". Lo agregué sin cambios y más adelante lo fui modificando a partir de ahí.
 
-Corregí algunos errores de breakpoints porque no todas las secciones los tenían y se rompían en móvil. Después le pedí la parte del código de localStorage para que se guardará el tema que había escogido al recargar. También para añadir utility para poder tener el estilo del botón con realce.
+Corregí algunos errores de breakpoints porque no todas las secciones los tenían y se rompían en móvil. Después le pedí la parte del código de localStorage para que se guardara el tema que había escogido al recargar. También para añadir utility para poder tener el estilo del botón con realce.
 
 Usé Claude para implementar el botón del modo oscuro y para que le diera un diseño parecido al estilo de mi web.
 
@@ -28,4 +28,4 @@ Algunos prompts usados:
 
 1. Al aplicar el modo oscuro, como yo ya había usado colores oscuros para la web, tuve que moverlos a .dark y dejar los del modo claro en @theme para que tuviera sentido. Descarté usar los mismos colores en una versión más clara porque quería que se notara el cambio, así que utilicé otros.
 
-2. El menú era invisible por el color base: los enlaces del menú, los de planes y los de destacados no se veían hasta pasar el ratón por encima. Fue culpa mía porque creé un token --color-base, y Tailwind lo confundió con la clase md:text-base y lo interpretó como color. Para arreglarlo podía renombrar el token a fondo otra vez o crear un color nav, así qu elo renombré porque era más facíl y así me ahorré crear un nuevo color personalizado y añadirlo.
+2. El menú era invisible por el color base: los enlaces del menú, los de planes y los de destacados no se veían hasta pasar el ratón por encima. Fue culpa mía porque creé un token --color-base, y Tailwind lo confundió con la clase md:text-base y lo interpretó como color. Para arreglarlo podía renombrar el token a fondo otra vez o crear un color nav, así que lo renombré porque era más fácil y así me ahorré crear un nuevo color personalizado y añadirlo.

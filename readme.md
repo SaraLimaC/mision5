@@ -23,6 +23,8 @@ Algunos prompts usados:
 - ¿Cómo meto un link de YouTube?
 - En Tailwind, ¿cómo hago que sean más pequeñas las fotos y estén centradas?
 - Dame una paleta de colores al estilo cyberpunk.
+- Necesito guardar el última tema que se mantenga al recargar
+- Como usó utility para meter el estilo de los botones que tienen realce en css y como lo añado al html.
 
 ## Autopsia
 

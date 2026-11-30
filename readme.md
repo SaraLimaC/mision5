@@ -15,7 +15,9 @@ Después le pedí que hiciera las imágenes insertadas más pequeñas y me dio: 
 
 Corregí algunos errores de breakpoints porque no todas las secciones los tenían y se rompían en móvil.
 
-Finalmente, para implementar el modo oscuro usé Claude para obtener los colores del modo claro a partir de los que ya tenía. Como los míos ya eran oscuros, los moví de @theme a @media y en @theme los sustituí por los del modo claro que me pasó la IA.
+Usé Claude para implementar el botón del modo oscuro y para que le diera un diseño parecido al estilo de mi web.
+
+Finalmente, para implementar el modo oscuro usé Claude para obtener los colores del modo claro a partir de los que ya tenía. Como los míos ya eran oscuros, los moví de @theme a .dark y en @theme los sustituí por los del modo claro que me pasó la IA.
 
 Algunos prompts usados:
 - ¿Cómo meto un link de YouTube?
@@ -26,4 +28,4 @@ Algunos prompts usados:
 
 1. Al aplicar el modo oscuro, como yo ya había usado colores oscuros para la web, tuve que moverlos a la media query y dejar los del modo claro en @theme para que tuviera sentido. Descarté usar los mismos colores en una versión más clara porque quería que se notara el cambio, así que utilicé otros.
 
-2. El menú era invisible por el color base: los enlaces del menú, los de planes y los de destacados no se veían hasta pasar el ratón por encima. Fue culpa mía porque creé un token --color-base, y Tailwind lo confundió con la clase md:text-base y lo interpretó como color. Para arreglarlo podía renombrar el token a fondo otra vez, pero como tenía que buscarlo y ajustarlo en el HTML, creé un color nav y así me ahorré tener que revisarlo todo.
+2. El menú era invisible por el color base: los enlaces del menú, los de planes y los de destacados no se veían hasta pasar el ratón por encima. Fue culpa mía porque creé un token --color-base, y Tailwind lo confundió con la clase md:text-base y lo interpretó como color. Para arreglarlo podía renombrar el token a fondo otra vez o crear un color nav, así qu elo renombré porque era más facíl y así me ahorré crear un nuevo color personalizado y añadirlo.

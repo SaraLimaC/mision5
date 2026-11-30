@@ -50,5 +50,7 @@
   
 }
 
-
+@utility btn-acento {
+  @apply rounded-lg bg-acento px-5 py-3 text-center font-semibold text-sobre-acento hover:bg-hover focus-visible:ring-2 focus-visible:ring-realce;
+}
 

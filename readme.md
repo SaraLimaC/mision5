@@ -13,7 +13,7 @@ Usé Gemini para añadir el enlace de los vídeos de YouTube y hacer que no se a
 
 Después le pedí que hiciera las imágenes insertadas más pequeñas y me dio: img src="..." alt="..." class="w-40 h-40 object-cover rounded-lg". Lo agregué sin cambios y más adelante lo fui modificando a partir de ahí.
 
-Corregí algunos errores de breakpoints porque no todas las secciones los tenían y se rompían en móvil.
+Corregí algunos errores de breakpoints porque no todas las secciones los tenían y se rompían en móvil. Después le pedí la parte del código de localStorage para que se guardará el tema que había escogido al recargar.
 
 Usé Claude para implementar el botón del modo oscuro y para que le diera un diseño parecido al estilo de mi web.
 

@@ -26,6 +26,6 @@ Algunos prompts usados:
 
 ## Autopsia
 
-1. Al aplicar el modo oscuro, como yo ya había usado colores oscuros para la web, tuve que moverlos a la media query y dejar los del modo claro en @theme para que tuviera sentido. Descarté usar los mismos colores en una versión más clara porque quería que se notara el cambio, así que utilicé otros.
+1. Al aplicar el modo oscuro, como yo ya había usado colores oscuros para la web, tuve que moverlos a .dark y dejar los del modo claro en @theme para que tuviera sentido. Descarté usar los mismos colores en una versión más clara porque quería que se notara el cambio, así que utilicé otros.
 
 2. El menú era invisible por el color base: los enlaces del menú, los de planes y los de destacados no se veían hasta pasar el ratón por encima. Fue culpa mía porque creé un token --color-base, y Tailwind lo confundió con la clase md:text-base y lo interpretó como color. Para arreglarlo podía renombrar el token a fondo otra vez o crear un color nav, así qu elo renombré porque era más facíl y así me ahorré crear un nuevo color personalizado y añadirlo.

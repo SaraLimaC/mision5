@@ -1,7 +1,6 @@
 import './style.css'
 
 const html = document.documentElement
-const botonTema = document.querySelector('#tema')
 const temaGuardado = localStorage.getItem('tema')
 const prefiereOscuro = window.matchMedia('(prefers-color-scheme: dark)').matches
 
@@ -13,4 +12,5 @@ if (temaGuardado === 'dark' || (!temaGuardado && prefiereOscuro)) {
 // Botón para alternar
 document.querySelector('#tema').addEventListener('click', () => {
   html.classList.toggle('dark')
+  localStorage.setItem('tema', html.classList.contains('dark') ? 'dark' : 'light')
 })
